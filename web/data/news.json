@@ -1,5 +1,59 @@
 [
   {
+    "id": "new-state-drone-restrictions-take-effect-2027-01-02",
+    "title": "New State Drone Restrictions Take Effect",
+    "source": "avweb.com",
+    "date": "2027-01-02",
+    "excerpt": "avweb.com reported a development involving drone policy and airspace security. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
+    "url": "https://avweb.com/aviation-news/new-state-drone-restrictions-take-effect",
+    "category": "regulation"
+  },
+  {
+    "id": "anti-drone-wires-planned-for-hmp-lowdham-grange-after-drug-smuggling-attempts-2027-01-02",
+    "title": "Anti - drone wires planned for HMP Lowdham Grange after drug smuggling attempts",
+    "source": "newarkadvertiser.co.uk",
+    "date": "2027-01-02",
+    "excerpt": "newarkadvertiser.co.uk reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
+    "url": "https://www.newarkadvertiser.co.uk/news/anti-drone-wires-planned-at-prison-previously-targeted-by-dr-9497487",
+    "category": "technology"
+  },
+  {
+    "id": "us-military-strike-on-cuba-identifying-the-dividing-line-between-low-risk-2027-01-01",
+    "title": "US military strike on Cuba – identifying the dividing line between low-risk and high-risk drone threats - Unmanned airspace",
+    "source": "Unmanned airspace",
+    "date": "2027-01-01",
+    "excerpt": "Unmanned airspace reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQ0pRM0l3dGNSNUtSQVBhM2gxVFZ3MkhDM2wzcTdOQktTN1BkQ0w0WXNoWVRKM0FqNkZGdVJUNWM0ekNXdkJBdjJFcG1WRnR5UmtSbW1RekI5UUFXdjY5bEs3Tld2NWxNSmpXd2hkb2ZEQmxrZEhRTDRBYm56MlA5cUZOVGdhYTRKYnFobHZiODJkNVIzREpDSHY4ZVVGTE5kenVtVjNEejE2c3JRckYtZXhfNmlja0lkQkFLVnhrQkJVcnljQ1VMWVpBUVdaaG9nWlZsUHM1Sy1RR3p6a0d1QmJtaXNqNjBrQmZwejc3dUpmUGFhb2VxTVJrc1owQQ?oc=5",
+    "category": "military"
+  },
+  {
+    "id": "doj-calls-pentagon-s-drone-defense-inadequate-in-trump-arch-appeal-dronexl-2027-01-01",
+    "title": "DOJ Calls Pentagon's Drone Defense 'Inadequate' in Trump Arch Appeal - DroneXL",
+    "source": "DroneXL",
+    "date": "2027-01-01",
+    "excerpt": "DroneXL reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ21PUmtvV2RtdlNoTGw2YzJZam5pQXVEUE1aVS1WYmRxT2o4VWJDUVVXZ19ORVJLZjkyUnY5dzNWREE3QjRkNDhtYzREOGItX0VHbExrUjBGd0hlVlM4d2lqc1YzVFgtZ1YyMXl6YTU1LUJVZ0V1WFdvSHRnZnBCUXUzWWJEQU5UVTR2Z1NVSmdYcDJSZVYxWllR?oc=5",
+    "category": "technology"
+  },
+  {
+    "id": "de-la-espriella-halts-33-471-billion-purchase-of-counter-drone-systems-2027-01-01",
+    "title": "De la Espriella halts $33.471 billion purchase of counter-drone systems for his security - International Business Times",
+    "source": "International Business Times",
+    "date": "2027-01-01",
+    "excerpt": "International Business Times reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMDY0UHc4QzFRekxMRl8xMzBubUlGN09sSlVxQ3FBanBvQjAzLTZHQV9BTGFpeW93M1FVdkRyYTU1S3Z0R3NNT0lMQ1F1aXd6dkE0d0E0QzdqOEFNNUZveUNDWlhUWktWMWtQYUEzTHh5dW1ocTRuamJiRHdXU0tWeC1n?oc=5",
+    "category": "technology"
+  },
+  {
+    "id": "ukraine-allocates-eur-1-billion-from-eu-loan-to-expand-defence-production-2027-01-01",
+    "title": "Ukraine allocates EUR 1 billion from EU loan to expand defence production, including C-UAS - Unmanned airspace",
+    "source": "Unmanned airspace",
+    "date": "2027-01-01",
+    "excerpt": "Unmanned airspace reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZzdTdkxCU29nZkRaYlJtQlZzMmtrZFRSY1hMd3FBeUxuVEJNZ2ZPaEZkTXFOcVpOeEhWRkE4VGZnSGhIRTgtaVgzRHBLRzd0WDVnYlItVGlaenhnX29UWnZUQzE0TWE5YzdSd0xLSlkxbUJFa040UXZscnJaOEdtbWtzZERSSXBXWGt1RTMwS2kzSkV1TXYzaWlKVFBDRWdsOWtuVHNaaTZGYU0xOWh1Q3JmVUwwaXBuOHg0bVpma3ItTUdfZFZTNURkOXFaTzFKeEJOTXhfUFlmMXlnaDJPeWNlOWEta1k?oc=5",
+    "category": "technology"
+  },
+  {
     "id": "multi-sensor-airspace-awareness-counter-uas-software-for-drone-detection-tracking-incident-2026-",
     "title": "Multi-Sensor Airspace Awareness & Counter-UAS Software for Drone Detection, Tracking & Incident Response - Unmanned Systems Technology",
     "source": "Unmanned Systems Technology",
@@ -70,6 +124,15 @@
     "excerpt": "Defense and Munitions reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX0pmT0ZkUUpWTjlwcW5FS3Uydkt0aTc3S0NYUkFDSHkxci11NjA1dVEyQU9tY1dnc1F2bkE4dkVRczdwSGNpVjhBVEVCX2Q2TWt1MnpaZllpb1VQUVpGcENBZlJGRkxCd0xIak5kcVR2SGRoUVpjZHBEY2NTdkxxa0dJYmZFbFZ0cHh5amdkYzM5ZE1jSjBUZTA4azNyb0dTWGRmWXpIZ1Y5YXZ4TWU1NlA5S2VHSlBiNlFndkdhVXNEdw?oc=5",
     "category": "military"
+  },
+  {
+    "id": "seriously-mistaken-judge-is-delaying-benefits-of-trump-s-counter-drone-detection-2026-12-31",
+    "title": "'Seriously mistaken' judge is delaying 'benefits' of Trump's 'counter-drone detection' arch despite 'security risk,' DOJ claims on appeal - AOL.com",
+    "source": "AOL.com",
+    "date": "2026-12-31",
+    "excerpt": "AOL.com reported a development involving drone detection and tracking. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGVuZlpUeGM2b3dXSzgzOTVZdjBEV3NKN216Y1hITFhNeGtvYXpUd2JHUDVVTVd2TXYybkNTOHpGM1p1b3FrNHdfdnJxaG1JSmljQU96VWhkOFdhZlhENFBNR0I2d095ZGMtZjV6U3lvWGNCMGlLVE1kT0VxU25HamhaLVZpQWVDbV9LcUd6MA?oc=5",
+    "category": "technology"
   },
   {
     "id": "watch-counter-drone-ceo-explains-how-cuba-s-drone-program-could-pose-2026-12-30",
@@ -834,69 +897,6 @@
     "date": "2026-12-21",
     "excerpt": "DroneXL reported a development involving drone detection and tracking. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MWDJERnctX0R6RVdZVnRyRm5YU0djS1lZT1lvWUhLUkFEVmhMSWQ3dDFRb2tEUmdYRjdKRE05YTI4Nm5nazhmS1NkTzBOR2RZNXdpQjltN1pTM011R2JkbFRGc3JoZ3QwMlF3MVR4bE9uM1Vkb2MyVDN3?oc=5",
-    "category": "technology"
-  },
-  {
-    "id": "parazero-receives-second-counter-drone-order-from-u-s-federal-agency-streetinsider-2026-12-21",
-    "title": "ParaZero receives second counter-drone order from U.S. federal agency - StreetInsider",
-    "source": "StreetInsider",
-    "date": "2026-12-21",
-    "excerpt": "StreetInsider reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjgtdWhMS2pCXzg3ek5tYjlpTzZudko0Ykh6SzJSUHNTWWdIcXVsd2w0VG02UE5hb2FmYUZRWE1xemcwOG0xMTY4SmhWTzJfWUxreEF1NkM3N0JadjNraXV3c3I4YzBMQy1sX2RmeTB3S1pFLTY5MlJ6VHNUMjhLLUQ2R2U0UUZ0STRrV29QbktBLXNWdGhyXzItcUJoMVlfOXRxRHkwNWloM1hNaHlBZHVBZ2lSalhOcl81aEp6LXBDVW5Xb3Vz?oc=5",
-    "category": "market"
-  },
-  {
-    "id": "nato-40b-counter-drone-push-has-a-coordination-gap-retired-general-warns-2026-12-20",
-    "title": "NATO $40B Counter - Drone Push Has a Coordination Gap , Retired General Warns",
-    "source": "military.com",
-    "date": "2026-12-20",
-    "excerpt": "military.com reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
-    "url": "https://www.military.com/nato-40b-counter-drone-push-has-a-coordination-gap-retired-general-warns",
-    "category": "military"
-  },
-  {
-    "id": "army-sends-15-counter-drone-finalists-including-powerus-to-morocco-dronexl-2026-12-20",
-    "title": "Army Sends 15 Counter-Drone Finalists, Including Powerus, to Morocco - DroneXL",
-    "source": "DroneXL",
-    "date": "2026-12-20",
-    "excerpt": "DroneXL reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54ZEtGbWNTX2ZsQVp3VHg3dUNMTjNkeU9EYktJOTBnVFhUR1B1THZHX0ZmZG9La2thQk5rM2hCYm5paHp4MW9IQjNLb3h5ZHFzTFBuZFUxZzkzUHRhcm9PcUtlOXdTRVhZdGhjbHFKd0U0LTBJT1QydHplVnQ?oc=5",
-    "category": "military"
-  },
-  {
-    "id": "airbus-selects-paras-defence-as-indian-partner-to-manufacture-five-unmanned-aircraft-2026-12-19",
-    "title": "Airbus Selects Paras Defence as Indian Partner to Manufacture Five Unmanned Aircraft Systems",
-    "source": "idrw.org",
-    "date": "2026-12-19",
-    "excerpt": "idrw.org reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
-    "url": "https://idrw.org/airbus-paras-defence-india-unmanned-aircraft-manufacturing-partnership",
-    "category": "technology"
-  },
-  {
-    "id": "india-tanzania-explore-co-production-of-drone-counter-drone-systems-as-fifth-2026-12-19",
-    "title": "India , Tanzania explore co - production of drone , counter - drone systems as fifth JDCC concludes in Jaipur",
-    "source": "africaleader.com",
-    "date": "2026-12-19",
-    "excerpt": "africaleader.com reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
-    "url": "http://www.africaleader.com/news/279482545/india-tanzania-explore-co-production-of-drone-counter-drone-systems-as-fifth-jdcc-concludes-in-jaipur",
-    "category": "technology"
-  },
-  {
-    "id": "india-tanzania-explore-co-production-of-drone-counter-drone-systems-as-fifth-2026-12-19",
-    "title": "India , Tanzania explore co - production of drone , counter - drone systems as fifth JDCC concludes in Jaipur",
-    "source": "nigeriasun.com",
-    "date": "2026-12-19",
-    "excerpt": "nigeriasun.com reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
-    "url": "http://www.nigeriasun.com/news/279482545/india-tanzania-explore-co-production-of-drone-counter-drone-systems-as-fifth-jdcc-concludes-in-jaipur",
-    "category": "technology"
-  },
-  {
-    "id": "us-vows-to-speed-up-deployment-of-counter-drone-systems-to-address-2026-12-19",
-    "title": "US vows to speed up deployment of counter - drone systems to address threats",
-    "source": "postbulletin.com",
-    "date": "2026-12-19",
-    "excerpt": "postbulletin.com reported a development involving counter-UAS operations. CounterUAVHub tracks it as a counter-UAS lead for security, regulation, and defense technology monitoring.",
-    "url": "https://www.postbulletin.com/news/national/us-vows-to-speed-up-deployment-of-counter-drone-systems-to-address-threats",
     "category": "technology"
   }
 ]
